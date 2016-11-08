@@ -27,7 +27,7 @@ Window > preference > Java > Installed JREs
 
 JDK1.8を新規に追加し、チェックを入れる。
 
-[Installed JREs](wiki/images/STS_Installed_JREs.PNG)
+[Installed JREs](images/STS_Installed_JREs.PNG)
 
 Window > preference > Java > Installed JREs > Execution Environments
 

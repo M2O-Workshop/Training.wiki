@@ -33,7 +33,7 @@ Window > preference > Java > Installed JREs > Execution Environments
 
 JDK1.8の選択肢が増えているので、チェックする。
 
-[Installed JREs](images\STS_ExecutionEnvironments.PNG)
+[Installed JREs](images/STS_ExecutionEnvironments.PNG)
 
 ### 6.GitHubとSTSの連携を設定する
 Eclipse+STSプラグインと同じ手順。

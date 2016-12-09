@@ -3,28 +3,28 @@
 ***  
 
 ### 1.GMFとは  
-  
+
 GitHub-Flavored-Markdownの頭文字を採った物。  
-  
+
 GitHubのREADME.mdやwikiはMarkdown形式で記述するが、  
 拡張された記法となっており、GFM/GitHub-Flavored-Markdownと呼ばれている。  
 
 基本的なルールは標準のMarkdownに準拠しているが、何点か違いがある。
-  
+
  * URL表記を自動でリンクに変換。
  * 簡略化したテーブル表記が可能。
  * 絵文字を利用可能。
-  
+
 高機能だが、通常のMarkdownをエミュレートしたビューワー上での表示と  
 実際にリポジトリにコミットした際の表示が異なる場合も少なくない。  
-  
+
 
 翻訳 GitHub Help - GitHub Flavored Markdown：http://qiita.com/qurage/items/a2f3f52c60d7c64b2e08
 
 ***  
-  
+
 ### 2.gripとは  
-  
+
 GitHub謹製の markdown API で Markdown をプレビューするオープンソフトウェア。  
 
 導入の手軽さに対して、GFMのViewerツールやサービスの中でも再現度は高い。  
@@ -33,10 +33,16 @@ Pythonで作成されているが、Eclipse-All-OneはPython環境も含んで�
 
 ソースコードもGitHubで公開されている。(https://github.com/joeyespo/grip)  
 
+<h5>
+※ただし、GFMのビューワーソフトウェアとしては、  
+　Git-Hub謹製のテキストエディタである  「Atom」に  
+　標準で同梱されているMarkdown PreViewも高性能である。
+</h2>
+
 ***  
-  
+
 ### 3.gripの導入  
-  
+
 コマンドプロンプトを起動し、Eclipse同梱のPythonにパスを通しておく。  
 一般ユーザーの場合は、**管理者権限**でプロンプトを起動しておくこと。  
 
@@ -119,7 +125,7 @@ Eclipseが起動中であれば構成の変更を検知するので、「変更�
 ### 5.備考  
 
  * ファイル名やパスに空白スペースを含むとPythonが区切り文字と解釈し、エラーとなる。
- 
+
  * 全角文字を含むファイル名やパスは問題なく動作する。
 
  * GFMの再現度はほぼ100%だが、絵文字のニュアンスといった細部には差異がある。
@@ -143,5 +149,3 @@ http://www.moongift.jp/2014/01/grip-github%E9%A2%A8%E3%81%ABmarkdown%E3%82%92htm
 
 GitHub markdown APIで遊ぶよ
 http://blog.tojiru.net/article/282553095.html
-
-

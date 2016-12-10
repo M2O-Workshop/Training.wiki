@@ -16,6 +16,7 @@
 
 lombokはJavaプログラムにおいて記述頻度の高いSetter/Getter等のコードを  
 コンパイル時に自動で生成する、jarモジュールである。  
+
 適用することでJavaソース上にコードを記述せずともClassファイルに  
 Objectが追加され、アプリケーションの中で利用することができる。
 
@@ -23,20 +24,21 @@ Objectが追加され、アプリケーションの中で利用することが�
 
 ### ３．ダウンロード～使用方法
 
-①以下サイトでlombok.jarをダウンロードする  
+**①以下サイトでlombok.jarをダウンロードする**  
  Project Lombok（https://projectlombok.org/）  
- ※m2oのサンプルアプリ「jsug-shop」フォルダにver_1.16.12を格納済み。  
+ ※m2oのサンプルアプリ「jsug-shop」フォルダにver_1.16.10を格納済み。  
 
-②lombok.jarをeclipseもしくはエクスプローラー上でダブルクリックする  
+**②lombok.jarをダブルクリックする**  
  ![lombok_main](images/lombok_main.PNG)  
- 表示されるウィンドウで適用するeclipseを選択し、「Install/Update」ボタンを押下。  
+ eclipseもしくはエクスプローラー上でlombok.jarをダブルクリック。  
+ 表示されるウィンドウで適用するeclipseを選択し、「Install/Update」ボタンを押下する。  
  初回ビルド時の１回のみで良く、eclipseの設定ファイル「eclipse.ini」が更新される。  
 
  eclipse上でダブルクリックした場合は、エディタで開けない旨の警告も表示されるが  
  「キャンセル」押下で閉じて問題ない。  
  ![lombok_eclipseAlert](images/lombok_eclipseAlert.PNG)  
 
-③アノテーションを付与する  
+**③アノテーションを付与する**  
  lombokを有効化したいクラスに専用のアノテーションを付与する。  
  対象アノテーションの詳細については、下記「４．」を参照。  
 
@@ -55,7 +57,7 @@ public class SampleEntity {
 
 lombokでの主な機能とアノテーションは以下の通り。  
 <br/>
-①lombok.Data
+**①lombok.Data**
 
 |  機能概要  |  Dataクラスの生成（一括）  |
 | :---- | :---- |
@@ -63,7 +65,7 @@ lombokでの主な機能とアノテーションは以下の通り。
 |  機能要約  |  メンバのgetterとsetterを自動生成する  |
 |  備考／使用箇所等  |  entityクラス等で使用する  |
 
-②lombok.Getter/lombok.Setter
+**②lombok.Getter/lombok.Setter**
 
 |  機能概要  |  Dataクラスの生成（個別）  |
 | :---- | :---- |
@@ -71,7 +73,7 @@ lombokでの主な機能とアノテーションは以下の通り。
 |  機能要約  |  メンバのgetter または setterを自動生成する  |
 |  備考／使用箇所等  |  entityクラス等で使用する  |
 
-③lombok.Value
+**③lombok.Value**
 
 |  機能概要  |  Valueクラスの生成  |
 | :---- | :---- |
@@ -79,7 +81,7 @@ lombokでの主な機能とアノテーションは以下の通り。
 |  機能要約  |  クラスとメンバをFinal化し、getterを自動生成  |
 |  備考／使用箇所等  |  定数クラス等で使用する  |
 
-④lombok.Builder
+**④lombok.Builder**
 
 |  機能概要  |  Builderクラスの生成  |
 | :---- | :---- |
@@ -93,17 +95,18 @@ lombokでの主な機能とアノテーションは以下の通り。
  ＝コンストラクタは最もSimpleだが柔軟性に欠くBuilderパターンと言える。  
  参考：http://qiita.com/disc99/items/840cf9936687f97a482b  
 
- ⑤lombok.NonNull
+**⑤lombok.NonNull**
 
- |  機能概要  |  NotNullの指定  |
- | :---- | :---- |
- |  アノテーション  |  @NonNull（メンバまたはメソッド引数に付与）  |
- |  機能要約  |  対象にnullがセットされた時点でNullPointerExceptionをスローする  |
- |  備考／使用箇所等  |  nullチェックのコードが割愛できる  |
+|  機能概要  |  NotNullの指定  |
+| :---- | :---- |
+|  アノテーション  |  @NonNull（メンバまたはメソッド引数に付与）  |
+|  機能要約  |  対象にnullがセットされた時点でNullPointerExceptionをスローする  |
+|  備考／使用箇所等  |  nullチェックのコードが割愛できる  |
 
 
 他にもコードを簡略化するアノテーションが多く用意されており、  
 詳細は以下サイトに綺麗にまとめられている。  
+
 Lombokを使った開発ひと巡り：http://blog.y-yuki.net/entry/2016/10/15/165320
 
 ***

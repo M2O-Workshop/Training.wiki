@@ -1,4 +1,6 @@
+<!--
 <link href="css/style.css" rel="stylesheet"></link>
+-->
 
 ***
 
@@ -37,6 +39,7 @@ HTML上でのテキスト表示が可能となる。
 　・メイリオ（プリセットフォント）  
 　「スタイルシートでメイリオを指定。1234567890ABCDEFG.」
 </p>
+<!--
 <p class="sample4">
 　・HuiFont29（Webフォント）  
 　「スタイルシートでHuiFont29を指定。1234567890ABCDEFG.」
@@ -45,7 +48,7 @@ HTML上でのテキスト表示が可能となる。
 　・ラノベPOP（Webフォント）  
 　「スタイルシートでラノベPOPを指定。1234567890ABCDEFG.」
 </p>
-
+-->
 ***
 
 ### ３．Webフォントのメリットデメリット  
@@ -110,6 +113,7 @@ p.test01 {
 Webフォントの詳細については以下URLを参照のこと。  
 [CSSのWebフォント指定に関する考察 2016年版]http://www.6666666.jp/design/20160218/  
 <br/>
+<!--
 なお、当ページの本文は以下のフリーフォントを使用して記述した。
 <br/>
 ・HuiFont29(http://hp.vector.co.jp/authors/VA039499/)  
@@ -121,5 +125,5 @@ Webフォントの詳細については以下URLを参照のこと。
 ・NotoSansCJKjp-Light(http://www.google.com/get/noto/#sans-jpan)  
 ※Webフォント使用時は配布元のライセンスや使用条件を必ず確認すること。  
 </p>
-
+-->
 ***

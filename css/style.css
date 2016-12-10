@@ -1,0 +1,45 @@
+@font-face {
+  font-family: 'lightnovel';
+  src: url('../fonts/ラノベPOP.otf');
+}
+
+@font-face {
+  font-family: 'HuiFont29';
+  src: url('../fonts/HuiFont29.ttf');
+}
+
+@font-face {
+  font-family: 'GenJyuuGothicL';
+  src: url('../fonts/GenJyuuGothicL-Monospace-Heavy.ttf');
+}
+
+@font-face {
+  font-family: 'KTEGAKI';
+  src: url('../fonts/KTEGAKI.ttf');
+}
+
+@font-face {
+  font-family: 'rounded-mplus';
+  src: url('../fonts/rounded-mplus-1mn-regular.ttf');
+}
+
+@font-face {
+  font-family: 'TanukiMagic';
+  src: url('../fonts/TanukiMagic.ttf');
+}
+
+@font-face {
+  font-family: 'NotoSansCJKjp';
+  src: url('../fonts/NotoSansCJKjp-Light.otf');
+}
+
+p.sample1 {font-family: "ＭＳ ゴシック",sans-serif; }
+p.sample2 {font-family: "ＭＳ 明朝",serif; }
+p.sample3 {font-family: メイリオ,Charcoal; }
+p.sample4 {font-family: HuiFont29,sans-serif; }
+p.sample5 {font-family: lightnovel,sans-serif; }
+p.sample6 {font-family: GenJyuuGothicL,sans-serif; }
+p.sample7 {font-family: KTEGAKI,sans-serif; }
+p.sample8 {font-family: rounded-mplus,sans-serif; }
+p.sample9 {font-family: TanukiMagic,sans-serif; }
+p.sample10 {font-family: NotoSansCJKjp,sans-serif; }
